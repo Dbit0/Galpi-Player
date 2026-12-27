@@ -1,0 +1,136 @@
+갈피 — 사용한 오픈소스 부품과 라이선스
+=====================================================
+
+이 프로그램은 아래 오픈소스 부품을 씁니다. 각 라이선스 전문은 이 폴더에 함께 들어 있습니다.
+프로그램 자체(갈피 코드)는 Dbit의 것이며 이 목록의 라이선스와 별개입니다.
+
+LGPL 부품은 설치 폴더 안에 별도 파일(DLL·EXE)로 들어 있어서, 같은 이름의 다른 버전으로
+바꿔 끼워 쓸 수 있습니다. 위치는 각 항목의 "파일"을 보세요 (설치 폴더 기준).
+
+
+1. mpv (libmpv) — 영상 재생
+   버전   : 0.42.0 (mpv 공식 릴리즈의 LGPL 빌드, -Dgpl=false)
+   라이선스: LGPL 2.1 이상  → mpv-LICENSE.LGPL.txt, LGPL-2.1.txt, mpv-Copyright.txt
+   파일   : _internal\lib\libmpv-2.dll
+   받은 곳 : https://github.com/mpv-player/mpv/releases/tag/v0.42.0
+             (libmpv-v0.42.0-x86_64-w64-mingw32-lgpl.zip, sha256 8e5f77430efc53ef175804ba6618527e3af0448a0dcabf04d3cc72659d1a6fce)
+   소스   : https://github.com/mpv-player/mpv/archive/refs/tags/v0.42.0.tar.gz
+   참고   : 이 DLL 안에는 FFmpeg(git-2026-11-04-baa68e6, LGPL 빌드)와 그 밖의 라이브러리가
+            함께 묶여 있습니다. 묶인 라이브러리의 목록과 빌드 방법은 위 mpv 릴리즈 페이지와
+            mpv 저장소의 빌드 설정(ci 폴더)에서 확인할 수 있습니다.
+            안에 묶인 FFmpeg 소스: https://github.com/FFmpeg/FFmpeg/tree/baa68e68b34e2de912eb7e94342cebd2545f05ed
+
+2. FFmpeg (ffmpeg.exe, ffprobe.exe와 그 DLL) — 파형 계산, 영상 정보 읽기, 구간 저장
+   버전   : n9.1-7-gb19b76de55 (BtbN FFmpeg-Builds의 LGPL shared 빌드, --enable-gpl 없음)
+   라이선스: LGPL 3 이상 (--enable-version3)  → FFmpeg-LICENSE.txt, LGPL-3.0.txt, GPL-3.0.txt
+   파일   : _internal\lib\ffmpeg.exe, ffprobe.exe, avcodec-63.dll, avdevice-63.dll, avfilter-12.dll,
+            avformat-63.dll, avutil-61.dll, swresample-7.dll, swscale-10.dll
+   받은 곳 : https://github.com/BtbN/FFmpeg-Builds/releases
+             (ffmpeg-n9.1-latest-win64-lgpl-shared-9.1.zip, sha256 8bdaf6dd7e4f884fc24112967ebe3880ab1f3ea77b31333bb274d9dcb37cec4f)
+   소스   : https://github.com/FFmpeg/FFmpeg/tree/b19b76de5528db185d0887a931957afbb16d3194
+            빌드 방법(함께 묶인 라이브러리 포함): https://github.com/BtbN/FFmpeg-Builds
+
+3. Qt 6 (PySide6, shiboken6) — 화면(창, 버튼, 그리기)
+   버전   : Qt 6.12.1, PySide6 6.12.1
+   라이선스: LGPL 3  → LGPL-3.0.txt, GPL-3.0.txt
+   파일   : _internal\PySide6\ 폴더의 Qt6*.dll, pyside6*.dll, _internal\shiboken6\
+   소스   : Qt      https://download.qt.io/official_releases/qt/6.12/6.12.1/single/
+            PySide6 https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/
+
+4. python-mpv — 파이썬에서 mpv를 부르는 연결 코드
+   버전   : 1.0.8
+   라이선스: GPL 2 이상 또는 LGPL 2.1 이상 중 선택 — 이 프로그램은 LGPL 2.1로 씁니다
+            → python-mpv-LICENSE.LGPL.txt
+   소스   : https://github.com/jaseg/python-mpv (태그 v1.0.8)
+
+5. Python — 프로그램 실행 환경
+   버전   : 3.12.10
+   라이선스: PSF License  → Python-LICENSE.txt
+
+6. NumPy — 파형 계산
+   버전   : 2.5.5
+   라이선스: BSD-3-Clause 등 (함께 묶인 부품 포함)  → numpy\ 폴더
+
+7. Pretendard — 글꼴
+   라이선스: SIL Open Font License 1.1  → Pretendard-OFL.txt
+   받은 곳 : https://github.com/orioncactus/pretendard
+
+8. PyInstaller — 프로그램을 하나로 묶는 도구 (실행 파일의 시작 부분에 들어감)
+   버전   : 6.22.3
+   라이선스: GPL 2 이상 + 묶은 프로그램은 어떤 라이선스로든 배포해도 된다는 예외 조항
+            → PyInstaller-COPYING.txt
+
+9. Microsoft Visual C++ 실행 파일 (Qt와 Python이 씀)
+   파일   : _internal\PySide6\MSVCP140*.dll, VCRUNTIME140*.dll 등
+   라이선스: Microsoft가 프로그램과 함께 재배포하도록 허용한 파일 (Visual Studio 재배포 가능 파일)
+   안내   : https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+
+10. 소프트웨어 OpenGL (opengl32sw.dll, Qt가 그래픽카드를 못 쓸 때 대신 씀)
+   라이선스: Mesa (MIT) — Qt에 들어 있는 부품
+   안내   : Qt에 들어 있는 부품들의 라이선스 목록 https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+11. faster-whisper — 받아쓰기(전사) 연결
+   버전   : 1.2.1
+   라이선스: MIT License  → faster_whisper\ 폴더
+   소스   : https://github.com/SYSTRAN/faster-whisper
+
+12. CTranslate2 — 받아쓰기 엔진
+   버전   : 4.9.2
+   라이선스: MIT License  → ctranslate2\ 폴더
+   소스   : https://github.com/OpenNMT/CTranslate2
+   참고   : 묶음 안의 libiomp5md.dll(Intel OpenMP)과 cudnn64_9.dll(엔비디아 cuDNN 연결 파일)은 각 회사의 재배포 조건을 따릅니다.
+
+13. sherpa-onnx — 화자 나누기(음성 분리) 연결
+   버전   : 2.0.3
+   라이선스: Apache-2.0 License  → sherpa_onnx\ 폴더
+   소스   : https://github.com/k2-fsa/sherpa-onnx
+
+14. ONNX Runtime — 화자 나누기·말소리 구간 찾기 실행 엔진
+   버전   : 1.32.0
+   라이선스: MIT License  → onnxruntime\ 폴더
+   소스   : https://onnxruntime.ai
+
+15. anthropic — AI 정리(내 Claude API 키로 보내기)
+   버전   : 2.17.0
+   라이선스: Apache-2.0 License  → anthropic\ 폴더
+   소스   : https://github.com/anthropics/anthropic-sdk-python
+
+
+16. 위 부품들이 함께 쓰는 파이썬 부품
+   라이선스 전문: python_부품\ 폴더 (부품마다 폴더 하나)
+    annotated-types 0.8.0 — MIT
+    anyio 4.16.0 — MIT
+    click 8.5.1 — BSD-3-Clause
+    colorama 0.4.6 — BSD-3-Clause
+    docstring-parser 0.18.0 — MIT
+    filelock 4.3.3 — MIT
+    fsspec 2026.9.0 — BSD-3-Clause
+    h11 0.16.0 — MIT
+    hf-xet 1.8.0 — Apache-2.0
+    httpcore2 2.18.0 — BSD-3-Clause
+    httpx2 2.18.0 — BSD-3-Clause
+    huggingface-hub 2.6.0 — Apache-2.0
+    idna 3.21 — BSD-3-Clause
+    jiter 0.19.0 — MIT
+    opentelemetry-api 1.46.1 — Apache-2.0
+    packaging 26.4 — Apache-2.0 OR BSD-2-Clause
+    pydantic 2.14.4 — MIT
+    pydantic-core 2.50.5 — MIT
+    pyyaml 6.0.4 — MIT
+    setuptools 84.2.1 — MIT
+    sniffio 1.3.1 — MIT OR Apache-2.0
+    tokenizers 0.23.3 — Apache-2.0
+    tqdm 4.70.1 — MPL-2.0 AND MIT
+    truststore 0.10.5 — MIT
+    typing-extensions 4.16.0 — PSF-2.0
+    typing-inspection 0.4.5 — MIT
+
+17. OpenSSL (libcrypto-3.dll, libssl-3.dll — Python에 딸린 암호 통신)
+   라이선스: Apache-2.0 License  → python_부품\huggingface_hub\LICENSE 와 같은 글
+   소스   : https://github.com/openssl/openssl
+
+
+소스 받기
+---------
+위 "소스" 주소에서 받을 수 있습니다. mpv와 FFmpeg(두 가지 모두)는 이 설치 파일에 넣은 그 버전의
+소스 묶음을 따로 보관하고 있으니, 위 주소가 사라졌으면 제작자(Dbit)에게 요청해 주세요.
