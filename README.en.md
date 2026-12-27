@@ -10,6 +10,8 @@
 
 <p align="center"><img src="images/hero-en.jpg" width="880" alt="Watching a game recording in Galpi, with three track waveforms and markers below the video"></p>
 
+<p align="center"><a href="https://www.youtube.com/watch?v=PpTVn8fGCjs"><img src="images/video-en.jpg" width="560" alt="Galpi intro video"></a><br><a href="https://www.youtube.com/watch?v=PpTVn8fGCjs"><b>▶ Watch the intro video (1:34)</b></a></p>
+
 If you record game sound, your mic and Discord to separate tracks in OBS, many players only let you hear one of them.
 Galpi plays **all of them together**, and you can mute the ones you don't need as you watch.
 

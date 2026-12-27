@@ -10,6 +10,8 @@
 
 <p align="center"><img src="images/hero.jpg" width="880" alt="갈피로 게임 녹화를 보는 화면. 아래에 트랙 세 개의 파형과 마커가 보인다"></p>
 
+<p align="center"><a href="https://www.youtube.com/watch?v=OKH6BegElNc"><img src="images/video.jpg" width="560" alt="갈피 소개 영상"></a><br><a href="https://www.youtube.com/watch?v=OKH6BegElNc"><b>▶ 소개 영상 보기 (1분 34초)</b></a></p>
+
 OBS로 게임 소리, 내 목소리, 디스코드를 트랙마다 따로 녹화하면, 많은 플레이어에서는 그중 하나만 들립니다.
 갈피는 **전부 같이** 들려주고, 듣다가 필요 없는 트랙은 바로 끌 수 있습니다.
 
