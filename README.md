@@ -1,92 +1,92 @@
-<p align="center"><img src="images/icon.png" width="96" alt="갈피 아이콘"></p>
+<p align="center"><img src="images/icon.png" width="96" alt="Galpi icon"></p>
 
-<h1 align="center">갈피</h1>
+<h1 align="center">Galpi</h1>
 
-<p align="center">녹화 영상의 <b>오디오 트랙을 모두 한꺼번에</b> 들으면서 보는 윈도우용 플레이어</p>
+<p align="center">A Windows video player that plays <b>every audio track of your recording at once</b></p>
 
-<p align="center"><a href="https://github.com/Dbit0/Galpi-Player/releases/latest"><img src="images/download.png" width="180" alt="갈피 받기"></a></p>
+<p align="center"><a href="https://github.com/Dbit0/Galpi-Player/releases/latest"><img src="images/download-en.png" width="180" alt="Download Galpi"></a></p>
 
-<p align="center">무료 · 윈도우 11 (64비트) · <a href="#설치">설치 방법</a> · <a href="패치노트.md">바뀐 점</a> · <a href="https://github.com/Dbit0/Galpi-Player/issues">버그 알리기</a> · <a href="README.en.md">English</a></p>
+<p align="center">Free · Windows 11 (64-bit) · <a href="#install">Install</a> · <a href="https://github.com/Dbit0/Galpi-Player/issues">Report a bug</a> · <a href="README.ko.md">한국어</a></p>
 
-<p align="center"><img src="images/hero.jpg" width="880" alt="갈피로 게임 녹화를 보는 화면. 아래에 트랙 세 개의 파형과 마커가 보인다"></p>
+<p align="center"><img src="images/hero-en.jpg" width="880" alt="Watching a game recording in Galpi, with three track waveforms and markers below the video"></p>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=OKH6BegElNc"><img src="images/video.jpg" width="560" alt="갈피 소개 영상"></a><br><a href="https://www.youtube.com/watch?v=OKH6BegElNc"><b>▶ 소개 영상 보기 (1분 34초)</b></a></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=PpTVn8fGCjs"><img src="images/video-en.jpg" width="560" alt="Galpi intro video"></a><br><a href="https://www.youtube.com/watch?v=PpTVn8fGCjs"><b>▶ Watch the intro video (1:34)</b></a></p>
 
-OBS로 게임 소리, 내 목소리, 디스코드를 트랙마다 따로 녹화하면, 많은 플레이어에서는 그중 하나만 들립니다.
-갈피는 **전부 같이** 들려주고, 듣다가 필요 없는 트랙은 바로 끌 수 있습니다.
+If you record game sound, your mic and Discord to separate tracks in OBS, many players only let you hear one of them.
+Galpi plays **all of them together**, and you can mute the ones you don't need as you watch.
 
-## 할 수 있는 것
+## What it does
 
-### 트랙마다 따로 듣기
+### Hear each track on its own terms
 
-트랙마다 끄기, 혼자 듣기, 볼륨, 색을 따로 정합니다. 파형이 같이 보여서 누가 언제 말했는지 눈으로 찾을 수 있습니다.
-처음에는 접혀 있습니다. 재생 바 왼쪽의 `^`나 `T`를 누르면 펼쳐집니다.
+Mute, solo, volume and color for every track. The waveforms show who spoke when, so you can find a moment by eye.
+The tracks are folded at first. Press `T` or the `^` to the left of the seek bar to open them.
 
-### 필요한 구간만 저장
+### Save just the part you need
 
-`I`로 시작, `O`로 끝을 찍고 `Ctrl+S`를 누릅니다. 다시 인코딩하지 않아서 빠르고 화질도 그대로입니다.
-남길 트랙과 볼륨을 고를 수 있고, `20MB`처럼 용량을 정하면 그 안에 들어가게 만듭니다.
+Press `I` for the start, `O` for the end, then `Ctrl+S`. Clips are cut without re-encoding, so it's fast and nothing is lost.
+Choose which tracks to keep and how loud they are, or set a limit such as `20 MB` and Galpi makes the clip fit.
 
-<p align="center"><img src="images/clip.jpg" width="760" alt="구간 저장 창. 시작과 끝, 남길 트랙, 용량 제한을 고른다"></p>
+<p align="center"><img src="images/clip-en.jpg" width="760" alt="The Save clip window, with start, end, tracks and size limit"></p>
 
-### 말을 글로, 글을 챕터로
+### Speech to text, text to chapters
 
-트랙마다 말을 받아써서 대본과 자막으로 보여 줍니다. 받아쓰기는 이 컴퓨터에서만 합니다.
-AI를 연결하면 대본을 읽고 챕터와 요약도 만들어 줍니다. 줄을 누르면 그 장면으로 갑니다.
+Galpi transcribes each track and shows it as a transcript and subtitles. Transcription runs entirely on your PC.
+Connect an AI and it reads the transcript to write chapters and a summary. Click any line to jump to that moment.
 
-<p align="center"><img src="images/script.jpg" width="880" alt="영상 옆에 챕터와 대본이 나란히 보이는 화면"></p>
+<p align="center"><img src="images/script-en.jpg" width="880" alt="Chapters and transcript side by side next to the video"></p>
 
-### 그 밖에
+### And more
 
-- **마커**: `B`로 찍고, 프리미어 프로로 그대로 보내기
-- **탭**: 영상 여러 개를 한 창에서 열고, 탭을 끌어내 새 창으로 떼기
-- **배속**: 16배까지(4배 넘게는 소리 없음). `스페이스`를 꾹 누르는 동안만 빨리 감기도 됩니다
-- **화면 확대**: 마우스 휠로 8배까지
-- **프록시**: 편집용 작은 사본을 여러 개 한 번에 만들기
-- **언어**: 한국어, English, 日本語, 简体中文, 繁體中文, Español (한국어 말고는 beta)
+- **Markers**: drop one with `B`, then send them to Premiere Pro
+- **Tabs**: open several videos in one window, or drag a tab out into its own
+- **Speed**: up to 16× (no sound above 4×). Hold `Space` to fast-forward only while you hold it
+- **Zoom**: up to 8× with the mouse wheel
+- **Proxies**: make small editing copies of many videos in one go
+- **Languages**: 한국어, English, 日本語, 简体中文, 繁體中文, Español. Everything except Korean is in beta
 
-## 설치
+## Install
 
-1. [가장 최신 버전](https://github.com/Dbit0/Galpi-Player/releases/latest)에서 `Galpi-setup-x.y.z.exe`를 받아 실행합니다.
-2. 파란 "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다. 아직 서명이 없는 프로그램이라 뜨는 창입니다.
-3. 새 버전이 나오면 갈피를 켤 때 알림이 뜹니다. **받으러 가기**를 눌러 작은 `Galpi-update-x.y.z.exe`를 받아 실행하면 됩니다. 설정은 그대로 남습니다.
+1. Get `Galpi-setup-x.y.z.exe` from the [latest release](https://github.com/Dbit0/Galpi-Player/releases/latest) and run it. It asks for your language first.
+2. If a blue "Windows protected your PC" window appears, choose **More info → Run anyway**. It appears because Galpi isn't code-signed yet.
+3. When a new version is out, Galpi tells you at startup. Choose **Download**, get the smaller `Galpi-update-x.y.z.exe` and run it. Your settings stay.
 
 > [!NOTE]
-> 윈도우 11의 **스마트 앱 컨트롤**이 켜져 있으면 설치가 막힐 수 있고, 갈피만 따로 허용할 수 없습니다 ([마이크로소프트 설명](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003)).
-> 윈도우 10에서는 아직 시험해 보지 못했습니다.
+> If **Smart App Control** is on in Windows 11, it may block the installer, and you can't allow a single app through it ([Microsoft's explanation](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003)).
+> Galpi hasn't been tested on Windows 10 yet.
 
-## 자주 쓰는 단축키
+## Handy shortcuts
 
-| 키 | 하는 일 | 키 | 하는 일 |
+| Key | Action | Key | Action |
 |---|---|---|---|
-| `스페이스` | 재생 / 일시정지 | `I` / `O` | 구간 시작 / 끝 |
-| `←` / `→` | 뒤로 / 앞으로 | `Ctrl+S` | 구간 저장 |
-| `,` / `.` | 한 프레임 뒤로 / 앞으로 | `S` | 스크린샷 |
-| `<` / `>` | 느리게 / 빠르게 | `Ctrl+C` | 스크린샷 복사 |
-| `↑` / `↓` | 볼륨 | `B` | 마커 찍기 |
-| `M` | 음소거 | `T` | 트랙 줄 보이기 / 숨기기 |
-| `=` / `-` | 재생 바 확대 / 축소 | `F11` | 전체 화면 |
+| `Space` | Play / pause | `I` / `O` | Clip start / end |
+| `←` / `→` | Back / forward | `Ctrl+S` | Save clip |
+| `,` / `.` | One frame back / forward | `S` | Screenshot |
+| `<` / `>` | Slower / faster | `Ctrl+C` | Copy screenshot |
+| `↑` / `↓` | Volume | `B` | Add marker |
+| `M` | Mute | `T` | Show / hide tracks |
+| `=` / `-` | Zoom the seek bar in / out | `F11` | Full screen |
 
-전체 목록은 **설정 → 연결 · 단축키**에 있고, 거기서 바꿀 수 있습니다. 더 많은 기능은 영상 위에서 **우클릭**하면 나옵니다.
+The full list is in **Settings → Apps · Keys**, where you can change them. **Right-click** the video for more features.
 
-## 인터넷으로 보내는 것
+## What goes over the internet
 
-영상과 소리는 이 컴퓨터에서만 다루고, 쓰는 기록은 모으지 않습니다. 인터넷으로 나가는 것은 아래가 전부입니다.
+Your video and audio stay on your PC, and Galpi collects no usage data. This is everything that uses the internet:
 
-- 켤 때 새 버전이 있는지 GitHub에 물어보기
-- 받아쓰기를 처음 쓸 때 모델 받기 (0.5~3GB). 엔비디아 그래픽카드로 빠르게 하려면 부품도 받음 (약 1.3GB)
-- **AI 정리**를 쓸 때, 직접 고른 AI로 대본과 화면 모음 보내기
-- **노션으로 내보내기**를 쓸 때, 그 내용을 내 노션으로 보내기
+- Asking GitHub at startup whether there is a new version
+- Downloading a model the first time you transcribe (0.5 to 3 GB), plus extra parts if you want to use an NVIDIA graphics card (about 1.3 GB)
+- **AI summary**: sends the transcript and a sheet of screenshots to the AI you picked
+- **Export to Notion**: sends that content to your own Notion
 
-## 버그 알리기
+## Reporting a bug
 
-[Issues](https://github.com/Dbit0/Galpi-Player/issues)에 갈피 버전, 무엇을 하다가 생겼는지, 어떤 영상이었는지(파일 형식)를 적어 주시면 찾기 쉽습니다.
-갈피가 갑자기 꺼졌다면 **설정 → 오류 기록**의 파일도 도움이 됩니다. 누구나 볼 수 있는 곳이니, 올리기 전에 이름이나 폴더 주소가 들어 있지 않은지 봐 주세요.
+Open an [issue](https://github.com/Dbit0/Galpi-Player/issues) with your Galpi version, what you were doing and the kind of video file. English is fine.
+If Galpi closed by itself, the file under **Settings → Error log** helps too. Issues are public, so please check it for names or folder paths before you post it.
 
-## 라이선스
+## License
 
-지금은 모든 기능이 무료입니다. 나중에 일부 기능은 유료가 될 수 있습니다.
+Every feature is free for now. Some may become paid later.
 
-이 저장소에는 프로그램 코드가 없고, 설치 파일과 안내만 있습니다. 함께 들어 있는 오픈소스 부품(FFmpeg, mpv, Python, PySide6/Qt 등)의 목록과 라이선스는 [`licenses/`](licenses/) 폴더에 있습니다.
+This repository holds the installers and notices, not the source code. The open-source parts inside Galpi (FFmpeg, mpv, Python, PySide6/Qt and others) and their licenses are listed in [`licenses/`](licenses/). The [release notes](패치노트.md) are in Korean.
 
-<sub>그림 속 대본과 챕터는 예시로 쓴 글입니다. 게임 화면은 마인크래프트이고, 갈피는 Mojang이나 Microsoft와 관계가 없습니다.</sub>
+<sub>The transcript and chapters in the pictures are made-up examples. The game shown is Minecraft. Galpi is not affiliated with Mojang or Microsoft.</sub>
