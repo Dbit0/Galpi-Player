@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://github.com/Dbit0/Galpi-Player/releases/latest"><img src="images/download.png" width="180" alt="갈피 받기"></a></p>
 
-<p align="center">무료 · 윈도우 11 (64비트) · <a href="#설치">설치 방법</a> · <a href="패치노트.md">바뀐 점</a> · <a href="https://github.com/Dbit0/Galpi-Player/issues">버그 알리기</a></p>
+<p align="center">무료 · 윈도우 11 (64비트) · <a href="#설치">설치 방법</a> · <a href="패치노트.md">바뀐 점</a> · <a href="https://github.com/Dbit0/Galpi-Player/issues">버그 알리기</a> · <a href="README.en.md">English</a></p>
 
 <p align="center"><img src="images/hero.jpg" width="880" alt="갈피로 게임 녹화를 보는 화면. 아래에 트랙 세 개의 파형과 마커가 보인다"></p>
 
