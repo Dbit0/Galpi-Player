@@ -49,7 +49,7 @@ Connect an AI and it reads the transcript to write chapters and a summary. Click
 
 1. Get `Galpi-setup-x.y.z.exe` from the [latest release](https://github.com/Dbit0/Galpi-Player/releases/latest) and run it. It asks for your language first.
 2. If a blue "Windows protected your PC" window appears, choose **More info → Run anyway**. It appears because Galpi isn't code-signed yet.
-3. When a new version is out, Galpi tells you at startup. Choose **Download**, get the smaller `Galpi-update-x.y.z.exe` and run it. Your settings stay.
+3. When a new version is out, an **Update** button appears next to the minimize button and in Settings. Click it and Galpi downloads the update, installs it and reopens with your tabs. Your settings stay.
 
 > [!NOTE]
 > If **Smart App Control** is on in Windows 11, it may block the installer, and you can't allow a single app through it ([Microsoft's explanation](https://support.microsoft.com/en-us/topic/what-is-smart-app-control-285ea03d-fa88-4d56-882e-6698afdb7003)).
@@ -73,7 +73,7 @@ The full list is in **Settings → Apps · Keys**, where you can change them. **
 
 Your video and audio stay on your PC, and Galpi collects no usage data. This is everything that uses the internet:
 
-- Asking GitHub at startup whether there is a new version
+- Asking GitHub at startup whether there is a new version, and downloading it when you click **Update**
 - Downloading a model the first time you transcribe (0.5 to 3 GB), plus extra parts if you want to use an NVIDIA graphics card (about 1.3 GB)
 - **AI summary**: sends the transcript and a sheet of screenshots to the AI you picked
 - **Export to Notion**: sends that content to your own Notion
