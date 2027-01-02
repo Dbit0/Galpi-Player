@@ -66,6 +66,7 @@ Connect an AI and it reads the transcript to write chapters and a summary. Click
 | `↑` / `↓` | Volume | `B` | Add marker |
 | `M` | Mute | `T` | Show / hide tracks |
 | `=` / `-` | Zoom the seek bar in / out | `F11` | Full screen |
+| `Ctrl+Tab` | Next tab | `Ctrl+W` | Close tab (or the window, if it's the only one) |
 
 The full list is in **Settings → Apps · Keys**, where you can change them. **Right-click** the video for more features.
 
